@@ -594,6 +594,7 @@ class BirdTracker:
             if not track_data.get('entered_roi', False) and track_id not in self.birds_entered_roi:
                 # Check recent frames for ROI presence
                 recent_frames = min(3, len(track_data['centroid_history']))
+                roi_hits = 0
                 for i in range(-recent_frames, 0):
                     if abs(i) <= len(track_data['centroid_history']):
                         centroid_idx = len(track_data['centroid_history']) + i
