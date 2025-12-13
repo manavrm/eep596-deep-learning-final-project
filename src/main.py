@@ -25,18 +25,13 @@ def pipeline(video_path: str) -> Dict[str, Any]:
     output_video_path = str(root / f"results/{base_name}_OUTPUT.mp4")
     output_json_path = str(root / f"results/{base_name}_STATS.json")
 
-    roi_path = data_dir / "roi_polygon.npy"
-    if roi_path.exists():
-        roi_polygon = np.load(str(roi_path))
-    else:
-        roi_polygon = getattr(config, "ROI_POLYGON", None)
-        if roi_polygon is None:
-            raise FileNotFoundError(
-                f"ROI file not found at {roi_path}. Create it (roi_polygon.npy), "
-                "or define ROI_POLYGON in config.py."
-            )
-        roi_polygon = np.array(roi_polygon, dtype=np.int32)
-        np.save(str(roi_path), roi_polygon)
+
+    roi_polygon = getattr(config, "ROI_POLYGON", None)
+    if roi_polygon is None:
+        raise FileNotFoundError(
+            f"Define ROI_POLYGON in config.py."
+        )
+    roi_polygon = np.array(roi_polygon, dtype=np.int32)
 
     validation_enabled = getattr(config, "VALIDATION_ENABLED", True)
     bird_tracker = BirdTracker(roi_polygon, validation_enabled=validation_enabled, config=config)
