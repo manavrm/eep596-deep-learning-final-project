@@ -108,39 +108,61 @@ class BirdTracker:
         return distance_to_center <= self.tracking_zone_radius
     
     def simple_roi_detection(self, bird_mask):
+        mask = bird_mask.astype(bool)
+        if mask.ndim != 2:
+            mask = mask.squeeze()
+        if mask.size == 0 or mask.sum() == 0:
+            return False, 0.0
 
-        try:
-            y_coords, x_coords = np.where(bird_mask > 0)
-            if len(x_coords) == 0:
-                return False, 0.0
+        h, w = mask.shape[:2]
+
+        # Build ROI mask in the SAME pixel space as the bird mask
+        roi_mask = np.zeros((h, w), dtype=np.uint8)
+        cv2.fillPoly(roi_mask, [self.roi_polygon.astype(np.int32)], 1)
+
+        bird_pixels = int(mask.sum())
+        inside_pixels = int((mask & (roi_mask.astype(bool))).sum())
+
+        roi_conf = inside_pixels / max(bird_pixels, 1)
+
+        # Typical thresholds are small (0.02–0.15) depending on ROI size.
+        in_roi = roi_conf >= self.roi_entry_threshold
+        return in_roi, float(roi_conf)
+
+    # def simple_roi_detection(self, bird_mask):
+
+    #     try:
+    #         y_coords, x_coords = np.where(bird_mask > 0)
+    #         if len(x_coords) == 0:
+    #             return False, 0.0
             
-            # Check if any pixels overlap with ROI rectangle
-            roi_pixels = 0
-            for i in range(0, len(x_coords), 2):
-                x, y = x_coords[i], y_coords[i]
-                if self.is_point_in_roi_rectangle((x, y)):
-                    roi_pixels += 1
+    #         # Check if any pixels overlap with ROI rectangle
+    #         roi_pixels = 0
+    #         for i in range(0, len(x_coords), 2):
+    #             x, y = x_coords[i], y_coords[i]
+    #             if self.is_point_in_roi_rectangle((x, y)):
+    #                 roi_pixels += 1
             
-            if roi_pixels > 0:
-                return True, 1.0
+    #         if roi_pixels > 0:
+    #             return True, 1.0
             
-            # Check centroid with small buffer
-            centroid_x = int(np.mean(x_coords))
-            centroid_y = int(np.mean(y_coords))
+    #         # Check centroid with small buffer
+    #         centroid_x = int(np.mean(x_coords))
+    #         centroid_y = int(np.mean(y_coords))
             
-            buffer = 5
-            for dx in range(-buffer, buffer + 1):
-                for dy in range(-buffer, buffer + 1):
-                    test_point = (centroid_x + dx, centroid_y + dy)
-                    if self.is_point_in_roi_rectangle(test_point):
-                        return True, 0.8
+    #         buffer = 5
+    #         for dx in range(-buffer, buffer + 1):
+    #             for dy in range(-buffer, buffer + 1):
+    #                 test_point = (centroid_x + dx, centroid_y + dy)
+    #                 if self.is_point_in_roi_rectangle(test_point):
+    #                     return True, 0.8
             
-            return False, 0.0
+    #         return False, 0.0
             
-        except Exception as e:
-            if self.debug_mode:
-                print(f"ROI detection error: {e}")
-            return False, 0.0
+    #     except Exception as e:
+    #         if self.debug_mode:
+    #             print(f"ROI detection error: {e}")
+    #         return False, 0.0
     
     def get_sam2_mask_id(self, mask, mask_index=None):
         if mask_index is not None:
