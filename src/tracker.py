@@ -105,7 +105,6 @@ class BirdTracker:
     def is_in_tracking_zone(self, centroid):
         """Check if bird is within tracking zone"""
         distance_to_center = self.calculate_distance(centroid, self.roi_center)
-        print(distance_to_center, self.tracking_zone_radius)
         return distance_to_center <= self.tracking_zone_radius
     
     def simple_roi_detection(self, bird_mask):
