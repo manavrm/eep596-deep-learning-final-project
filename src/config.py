@@ -21,12 +21,6 @@ ROI_POLYGON = np.array([
     [400, 300],  # bottom-right 400 360
     [300, 300],  # bottom-left 280 360
 ], dtype=int)
-# ROI_POLYGON = np.array([
-#     [580, 550],  # top-left 280 280
-#     [780, 550],  # top-right 400 280
-#     [780, 720],  # bottom-right 400 360
-#     [580, 720],  # bottom-left 280 360
-# ], dtype=int)
 
 # ============================================================================
 # TEST SEGMENTS
