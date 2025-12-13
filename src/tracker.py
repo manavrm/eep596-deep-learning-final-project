@@ -409,11 +409,11 @@ class BirdTracker:
             confidence = float(detection['confidence'])
             sam2_mask_id = detection.get('sam2_mask_id', self.get_sam2_mask_id(mask, mask_index=i))
             centroid = self.get_mask_centroid(mask)
-            print(centroid, self.roi_center)
             _ = self.is_in_tracking_zone(centroid)
 
             if centroid: # and self.is_in_tracking_zone(centroid):
                 in_roi, roi_confidence = self.simple_roi_detection(mask)
+                print(centroid, in_roi, roi_confidence)
                 if in_roi:
                     birds_in_roi_this_frame += 1
 
