@@ -394,7 +394,6 @@ class BirdTracker:
     def update_tracks(self, bird_detections):
 
         self.frame_count += 1
-        self.update_recently_lost_tracks()
         
         # Process pending validations
         if self.validation_enabled:
@@ -565,6 +564,8 @@ class BirdTracker:
             print(f"Frame {self.frame_count}: {len(zone_detections)} detections, "
                   f"{birds_in_roi_this_frame} in ROI, {active_tracks} active, "
                   f"{lost_tracks} lost, {confirmed_birds} confirmed, {pending_birds} pending validation")
+            
+        self.update_recently_lost_tracks()
     
     def process_end_of_video(self):
 
