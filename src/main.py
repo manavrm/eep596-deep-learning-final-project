@@ -34,7 +34,7 @@ def pipeline(video_path: str) -> Dict[str, Any]:
     roi_polygon = np.array(roi_polygon, dtype=np.int32)
 
     validation_enabled = getattr(config, "VALIDATION_ENABLED", True)
-    bird_tracker = BirdTracker(roi_polygon, validation_enabled=validation_enabled, config=config)
+    bird_tracker = BirdTracker(roi_polygon, validation_enabled=validation_enabled, config=None)
 
     yolo_path = getattr(config, "YOLO_MODEL_PATH", "data/yolo11x.pt")
     sam_path = getattr(config, "SAM_MODEL_PATH", "sam2_b.pt")
