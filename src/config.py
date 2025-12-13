@@ -65,7 +65,7 @@ TRACKING_ZONE_RADIUS = 150
 # ============================================================================
 # VALIDATION SYSTEM CONFIGURATION
 # ============================================================================
-VALIDATION_ENABLED = True  # Enable/disable post-entry validation
+VALIDATION_ENABLED = False  # Enable/disable post-entry validation
 VALIDATION_DELAY_FRAMES = 8  # frames to wait before validating
 
 FRAMES_TO_DISAPPEAR_THRESHOLD = 4  # bird must disappear within 2 frames
