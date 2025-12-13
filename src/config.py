@@ -16,10 +16,10 @@ DEFAULT_VIDEO_PATH = "data/downloaded_video.mp4"
 # ============================================================================
 # ROI polygon coordinates (rectangle around chimney)
 ROI_POLYGON = np.array([
-    [280, 280],  # top-left 280 280
-    [400, 280],  # top-right 400 280
-    [400, 360],  # bottom-right 400 360
-    [280, 360],  # bottom-left 280 360
+    [250, 250],  # top-left 280 280
+    [450, 250],  # top-right 400 280
+    [450, 350],  # bottom-right 400 360
+    [250, 350],  # bottom-left 280 360
 ], dtype=int)
 # ROI_POLYGON = np.array([
 #     [580, 550],  # top-left 280 280
