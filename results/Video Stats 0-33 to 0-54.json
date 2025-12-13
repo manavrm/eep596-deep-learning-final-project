@@ -1,0 +1,3058 @@
+{
+    "summary": {
+        "video_file": "downloaded_video_0-33_to_0-54.mp4",
+        "total_frames_processed": 504,
+        "total_birds_counted": 90,
+        "birds_added_at_end": 0,
+        "method": "multiple_bird_tracking_with_optional_validation",
+        "validation_enabled": true,
+        "validation_stats": {
+            "validated_real": 90,
+            "rejected_false": 8
+        }
+    },
+    "frame_by_frame": [
+        {
+            "frame_idx": 0,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 1,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 2,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 3,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 4,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 5,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 6,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 7,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 8,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 9,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 10,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 11,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 12,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 13,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 14,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 15,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 16,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 17,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 18,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 19,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 20,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 21,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 22,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 23,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 24,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 25,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 26,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 27,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 28,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 29,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 30,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 31,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 32,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 33,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 34,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 35,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 36,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 37,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 38,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 39,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 40,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 41,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 42,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 43,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 44,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 45,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 46,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 47,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 48,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 49,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 50,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 51,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 52,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 53,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 54,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 55,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 56,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 57,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 58,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 59,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 60,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 61,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 62,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 63,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 64,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 65,
+            "total_count": 0,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 66,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 67,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 68,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 69,
+            "total_count": 0,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 70,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 71,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 72,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 73,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 74,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 75,
+            "total_count": 0,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 76,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 77,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 78,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 79,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 80,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 81,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 82,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 83,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 84,
+            "total_count": 0,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 85,
+            "total_count": 0,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 86,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 87,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 88,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 89,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 90,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 91,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 92,
+            "total_count": 0,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 93,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 94,
+            "total_count": 0,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 95,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 96,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 97,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 98,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 99,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 100,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 101,
+            "total_count": 0,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 102,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 103,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 104,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 105,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 106,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 107,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 108,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 109,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 110,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 111,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 112,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 113,
+            "total_count": 0,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 114,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 115,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 116,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 117,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 118,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 119,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 120,
+            "total_count": 0,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 121,
+            "total_count": 0,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 122,
+            "total_count": 0,
+            "birds_detected": 7,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 123,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 124,
+            "total_count": 0,
+            "birds_detected": 12,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 125,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 126,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 127,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 128,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 129,
+            "total_count": 0,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 130,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 131,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 132,
+            "total_count": 0,
+            "birds_detected": 13,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 133,
+            "total_count": 0,
+            "birds_detected": 13,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 134,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 135,
+            "total_count": 0,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 136,
+            "total_count": 0,
+            "birds_detected": 9,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 137,
+            "total_count": 0,
+            "birds_detected": 10,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 138,
+            "total_count": 0,
+            "birds_detected": 10,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 139,
+            "total_count": 0,
+            "birds_detected": 10,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 140,
+            "total_count": 0,
+            "birds_detected": 12,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 141,
+            "total_count": 0,
+            "birds_detected": 12,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 142,
+            "total_count": 0,
+            "birds_detected": 12,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 143,
+            "total_count": 1,
+            "birds_detected": 14,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 144,
+            "total_count": 1,
+            "birds_detected": 12,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 145,
+            "total_count": 1,
+            "birds_detected": 12,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 146,
+            "total_count": 1,
+            "birds_detected": 12,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 147,
+            "total_count": 1,
+            "birds_detected": 13,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 148,
+            "total_count": 1,
+            "birds_detected": 9,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 149,
+            "total_count": 1,
+            "birds_detected": 9,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 150,
+            "total_count": 1,
+            "birds_detected": 11,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 151,
+            "total_count": 1,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 152,
+            "total_count": 1,
+            "birds_detected": 7,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 153,
+            "total_count": 1,
+            "birds_detected": 8,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 154,
+            "total_count": 1,
+            "birds_detected": 9,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 155,
+            "total_count": 1,
+            "birds_detected": 8,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 156,
+            "total_count": 2,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 157,
+            "total_count": 2,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 158,
+            "total_count": 3,
+            "birds_detected": 11,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 159,
+            "total_count": 4,
+            "birds_detected": 15,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 160,
+            "total_count": 4,
+            "birds_detected": 4,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 161,
+            "total_count": 4,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 162,
+            "total_count": 4,
+            "birds_detected": 13,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 163,
+            "total_count": 4,
+            "birds_detected": 13,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 164,
+            "total_count": 4,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 165,
+            "total_count": 4,
+            "birds_detected": 10,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 166,
+            "total_count": 4,
+            "birds_detected": 11,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 167,
+            "total_count": 4,
+            "birds_detected": 13,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 168,
+            "total_count": 5,
+            "birds_detected": 16,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 169,
+            "total_count": 5,
+            "birds_detected": 14,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 170,
+            "total_count": 5,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 171,
+            "total_count": 5,
+            "birds_detected": 14,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 172,
+            "total_count": 5,
+            "birds_detected": 10,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 173,
+            "total_count": 5,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 174,
+            "total_count": 5,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 175,
+            "total_count": 6,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 176,
+            "total_count": 7,
+            "birds_detected": 8,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 177,
+            "total_count": 8,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 178,
+            "total_count": 8,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 179,
+            "total_count": 8,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 180,
+            "total_count": 8,
+            "birds_detected": 13,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 181,
+            "total_count": 8,
+            "birds_detected": 13,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 182,
+            "total_count": 9,
+            "birds_detected": 12,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 183,
+            "total_count": 9,
+            "birds_detected": 14,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 184,
+            "total_count": 10,
+            "birds_detected": 14,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 185,
+            "total_count": 10,
+            "birds_detected": 13,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 186,
+            "total_count": 10,
+            "birds_detected": 16,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 187,
+            "total_count": 10,
+            "birds_detected": 16,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 188,
+            "total_count": 10,
+            "birds_detected": 14,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 189,
+            "total_count": 10,
+            "birds_detected": 15,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 190,
+            "total_count": 11,
+            "birds_detected": 14,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 191,
+            "total_count": 11,
+            "birds_detected": 13,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 192,
+            "total_count": 12,
+            "birds_detected": 16,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 193,
+            "total_count": 13,
+            "birds_detected": 16,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 194,
+            "total_count": 14,
+            "birds_detected": 16,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 195,
+            "total_count": 14,
+            "birds_detected": 15,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 196,
+            "total_count": 14,
+            "birds_detected": 16,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 197,
+            "total_count": 14,
+            "birds_detected": 14,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 198,
+            "total_count": 15,
+            "birds_detected": 16,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 199,
+            "total_count": 15,
+            "birds_detected": 16,
+            "active_tracks": 10
+        },
+        {
+            "frame_idx": 200,
+            "total_count": 16,
+            "birds_detected": 15,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 201,
+            "total_count": 16,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 202,
+            "total_count": 17,
+            "birds_detected": 13,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 203,
+            "total_count": 17,
+            "birds_detected": 16,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 204,
+            "total_count": 17,
+            "birds_detected": 14,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 205,
+            "total_count": 17,
+            "birds_detected": 15,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 206,
+            "total_count": 17,
+            "birds_detected": 15,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 207,
+            "total_count": 17,
+            "birds_detected": 17,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 208,
+            "total_count": 18,
+            "birds_detected": 15,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 209,
+            "total_count": 18,
+            "birds_detected": 17,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 210,
+            "total_count": 18,
+            "birds_detected": 15,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 211,
+            "total_count": 19,
+            "birds_detected": 15,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 212,
+            "total_count": 20,
+            "birds_detected": 16,
+            "active_tracks": 10
+        },
+        {
+            "frame_idx": 213,
+            "total_count": 21,
+            "birds_detected": 15,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 214,
+            "total_count": 22,
+            "birds_detected": 18,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 215,
+            "total_count": 23,
+            "birds_detected": 15,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 216,
+            "total_count": 23,
+            "birds_detected": 15,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 217,
+            "total_count": 23,
+            "birds_detected": 11,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 218,
+            "total_count": 24,
+            "birds_detected": 10,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 219,
+            "total_count": 24,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 220,
+            "total_count": 24,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 221,
+            "total_count": 25,
+            "birds_detected": 9,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 222,
+            "total_count": 26,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 223,
+            "total_count": 26,
+            "birds_detected": 14,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 224,
+            "total_count": 27,
+            "birds_detected": 14,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 225,
+            "total_count": 27,
+            "birds_detected": 14,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 226,
+            "total_count": 27,
+            "birds_detected": 11,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 227,
+            "total_count": 27,
+            "birds_detected": 14,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 228,
+            "total_count": 28,
+            "birds_detected": 13,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 229,
+            "total_count": 28,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 230,
+            "total_count": 28,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 231,
+            "total_count": 29,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 232,
+            "total_count": 29,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 233,
+            "total_count": 30,
+            "birds_detected": 14,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 234,
+            "total_count": 30,
+            "birds_detected": 11,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 235,
+            "total_count": 30,
+            "birds_detected": 12,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 236,
+            "total_count": 30,
+            "birds_detected": 12,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 237,
+            "total_count": 30,
+            "birds_detected": 11,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 238,
+            "total_count": 30,
+            "birds_detected": 12,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 239,
+            "total_count": 30,
+            "birds_detected": 10,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 240,
+            "total_count": 30,
+            "birds_detected": 11,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 241,
+            "total_count": 30,
+            "birds_detected": 9,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 242,
+            "total_count": 30,
+            "birds_detected": 9,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 243,
+            "total_count": 30,
+            "birds_detected": 10,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 244,
+            "total_count": 30,
+            "birds_detected": 8,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 245,
+            "total_count": 31,
+            "birds_detected": 11,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 246,
+            "total_count": 32,
+            "birds_detected": 9,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 247,
+            "total_count": 32,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 248,
+            "total_count": 32,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 249,
+            "total_count": 33,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 250,
+            "total_count": 33,
+            "birds_detected": 10,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 251,
+            "total_count": 34,
+            "birds_detected": 10,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 252,
+            "total_count": 34,
+            "birds_detected": 10,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 253,
+            "total_count": 34,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 254,
+            "total_count": 34,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 255,
+            "total_count": 34,
+            "birds_detected": 5,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 256,
+            "total_count": 34,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 257,
+            "total_count": 34,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 258,
+            "total_count": 34,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 259,
+            "total_count": 34,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 260,
+            "total_count": 35,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 261,
+            "total_count": 36,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 262,
+            "total_count": 36,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 263,
+            "total_count": 36,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 264,
+            "total_count": 36,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 265,
+            "total_count": 36,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 266,
+            "total_count": 36,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 267,
+            "total_count": 36,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 268,
+            "total_count": 36,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 269,
+            "total_count": 36,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 270,
+            "total_count": 36,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 271,
+            "total_count": 36,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 272,
+            "total_count": 36,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 273,
+            "total_count": 37,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 274,
+            "total_count": 37,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 275,
+            "total_count": 37,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 276,
+            "total_count": 37,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 277,
+            "total_count": 37,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 278,
+            "total_count": 37,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 279,
+            "total_count": 37,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 280,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 281,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 282,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 283,
+            "total_count": 37,
+            "birds_detected": 9,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 284,
+            "total_count": 37,
+            "birds_detected": 9,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 285,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 286,
+            "total_count": 37,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 287,
+            "total_count": 37,
+            "birds_detected": 8,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 288,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 289,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 290,
+            "total_count": 37,
+            "birds_detected": 7,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 291,
+            "total_count": 38,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 292,
+            "total_count": 38,
+            "birds_detected": 4,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 293,
+            "total_count": 38,
+            "birds_detected": 5,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 294,
+            "total_count": 39,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 295,
+            "total_count": 39,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 296,
+            "total_count": 41,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 297,
+            "total_count": 41,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 298,
+            "total_count": 41,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 299,
+            "total_count": 41,
+            "birds_detected": 8,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 300,
+            "total_count": 41,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 301,
+            "total_count": 41,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 302,
+            "total_count": 41,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 303,
+            "total_count": 41,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 304,
+            "total_count": 41,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 305,
+            "total_count": 41,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 306,
+            "total_count": 42,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 307,
+            "total_count": 42,
+            "birds_detected": 7,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 308,
+            "total_count": 43,
+            "birds_detected": 7,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 309,
+            "total_count": 43,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 310,
+            "total_count": 43,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 311,
+            "total_count": 44,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 312,
+            "total_count": 44,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 313,
+            "total_count": 44,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 314,
+            "total_count": 45,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 315,
+            "total_count": 45,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 316,
+            "total_count": 45,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 317,
+            "total_count": 45,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 318,
+            "total_count": 45,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 319,
+            "total_count": 45,
+            "birds_detected": 9,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 320,
+            "total_count": 45,
+            "birds_detected": 8,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 321,
+            "total_count": 46,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 322,
+            "total_count": 46,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 323,
+            "total_count": 46,
+            "birds_detected": 2,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 324,
+            "total_count": 47,
+            "birds_detected": 5,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 325,
+            "total_count": 47,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 326,
+            "total_count": 48,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 327,
+            "total_count": 49,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 328,
+            "total_count": 49,
+            "birds_detected": 9,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 329,
+            "total_count": 49,
+            "birds_detected": 8,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 330,
+            "total_count": 49,
+            "birds_detected": 8,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 331,
+            "total_count": 49,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 332,
+            "total_count": 49,
+            "birds_detected": 7,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 333,
+            "total_count": 50,
+            "birds_detected": 8,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 334,
+            "total_count": 50,
+            "birds_detected": 9,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 335,
+            "total_count": 50,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 336,
+            "total_count": 50,
+            "birds_detected": 10,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 337,
+            "total_count": 50,
+            "birds_detected": 10,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 338,
+            "total_count": 52,
+            "birds_detected": 10,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 339,
+            "total_count": 52,
+            "birds_detected": 10,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 340,
+            "total_count": 52,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 341,
+            "total_count": 52,
+            "birds_detected": 10,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 342,
+            "total_count": 52,
+            "birds_detected": 11,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 343,
+            "total_count": 52,
+            "birds_detected": 11,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 344,
+            "total_count": 52,
+            "birds_detected": 11,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 345,
+            "total_count": 53,
+            "birds_detected": 13,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 346,
+            "total_count": 53,
+            "birds_detected": 12,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 347,
+            "total_count": 53,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 348,
+            "total_count": 53,
+            "birds_detected": 12,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 349,
+            "total_count": 53,
+            "birds_detected": 10,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 350,
+            "total_count": 53,
+            "birds_detected": 10,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 351,
+            "total_count": 54,
+            "birds_detected": 15,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 352,
+            "total_count": 54,
+            "birds_detected": 13,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 353,
+            "total_count": 54,
+            "birds_detected": 9,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 354,
+            "total_count": 54,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 355,
+            "total_count": 55,
+            "birds_detected": 13,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 356,
+            "total_count": 56,
+            "birds_detected": 13,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 357,
+            "total_count": 57,
+            "birds_detected": 11,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 358,
+            "total_count": 57,
+            "birds_detected": 9,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 359,
+            "total_count": 57,
+            "birds_detected": 14,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 360,
+            "total_count": 58,
+            "birds_detected": 15,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 361,
+            "total_count": 58,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 362,
+            "total_count": 58,
+            "birds_detected": 14,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 363,
+            "total_count": 59,
+            "birds_detected": 14,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 364,
+            "total_count": 60,
+            "birds_detected": 11,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 365,
+            "total_count": 60,
+            "birds_detected": 13,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 366,
+            "total_count": 60,
+            "birds_detected": 11,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 367,
+            "total_count": 62,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 368,
+            "total_count": 62,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 369,
+            "total_count": 63,
+            "birds_detected": 12,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 370,
+            "total_count": 63,
+            "birds_detected": 14,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 371,
+            "total_count": 63,
+            "birds_detected": 16,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 372,
+            "total_count": 63,
+            "birds_detected": 18,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 373,
+            "total_count": 64,
+            "birds_detected": 19,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 374,
+            "total_count": 64,
+            "birds_detected": 18,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 375,
+            "total_count": 64,
+            "birds_detected": 19,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 376,
+            "total_count": 64,
+            "birds_detected": 14,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 377,
+            "total_count": 64,
+            "birds_detected": 18,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 378,
+            "total_count": 65,
+            "birds_detected": 20,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 379,
+            "total_count": 66,
+            "birds_detected": 16,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 380,
+            "total_count": 67,
+            "birds_detected": 17,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 381,
+            "total_count": 69,
+            "birds_detected": 19,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 382,
+            "total_count": 69,
+            "birds_detected": 19,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 383,
+            "total_count": 70,
+            "birds_detected": 17,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 384,
+            "total_count": 70,
+            "birds_detected": 22,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 385,
+            "total_count": 70,
+            "birds_detected": 23,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 386,
+            "total_count": 70,
+            "birds_detected": 23,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 387,
+            "total_count": 70,
+            "birds_detected": 20,
+            "active_tracks": 8
+        },
+        {
+            "frame_idx": 388,
+            "total_count": 70,
+            "birds_detected": 22,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 389,
+            "total_count": 70,
+            "birds_detected": 19,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 390,
+            "total_count": 70,
+            "birds_detected": 20,
+            "active_tracks": 11
+        },
+        {
+            "frame_idx": 391,
+            "total_count": 70,
+            "birds_detected": 17,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 392,
+            "total_count": 70,
+            "birds_detected": 18,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 393,
+            "total_count": 70,
+            "birds_detected": 18,
+            "active_tracks": 12
+        },
+        {
+            "frame_idx": 394,
+            "total_count": 72,
+            "birds_detected": 15,
+            "active_tracks": 9
+        },
+        {
+            "frame_idx": 395,
+            "total_count": 72,
+            "birds_detected": 11,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 396,
+            "total_count": 73,
+            "birds_detected": 13,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 397,
+            "total_count": 74,
+            "birds_detected": 11,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 398,
+            "total_count": 76,
+            "birds_detected": 10,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 399,
+            "total_count": 76,
+            "birds_detected": 10,
+            "active_tracks": 7
+        },
+        {
+            "frame_idx": 400,
+            "total_count": 76,
+            "birds_detected": 7,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 401,
+            "total_count": 76,
+            "birds_detected": 7,
+            "active_tracks": 6
+        },
+        {
+            "frame_idx": 402,
+            "total_count": 76,
+            "birds_detected": 7,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 403,
+            "total_count": 76,
+            "birds_detected": 10,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 404,
+            "total_count": 76,
+            "birds_detected": 10,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 405,
+            "total_count": 79,
+            "birds_detected": 5,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 406,
+            "total_count": 80,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 407,
+            "total_count": 80,
+            "birds_detected": 5,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 408,
+            "total_count": 81,
+            "birds_detected": 4,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 409,
+            "total_count": 81,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 410,
+            "total_count": 81,
+            "birds_detected": 4,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 411,
+            "total_count": 81,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 412,
+            "total_count": 81,
+            "birds_detected": 2,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 413,
+            "total_count": 82,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 414,
+            "total_count": 82,
+            "birds_detected": 4,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 415,
+            "total_count": 82,
+            "birds_detected": 3,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 416,
+            "total_count": 82,
+            "birds_detected": 2,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 417,
+            "total_count": 82,
+            "birds_detected": 2,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 418,
+            "total_count": 82,
+            "birds_detected": 5,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 419,
+            "total_count": 82,
+            "birds_detected": 3,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 420,
+            "total_count": 83,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 421,
+            "total_count": 83,
+            "birds_detected": 5,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 422,
+            "total_count": 83,
+            "birds_detected": 8,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 423,
+            "total_count": 83,
+            "birds_detected": 7,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 424,
+            "total_count": 83,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 425,
+            "total_count": 83,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 426,
+            "total_count": 83,
+            "birds_detected": 6,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 427,
+            "total_count": 84,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 428,
+            "total_count": 84,
+            "birds_detected": 7,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 429,
+            "total_count": 84,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 430,
+            "total_count": 84,
+            "birds_detected": 5,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 431,
+            "total_count": 84,
+            "birds_detected": 8,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 432,
+            "total_count": 84,
+            "birds_detected": 7,
+            "active_tracks": 5
+        },
+        {
+            "frame_idx": 433,
+            "total_count": 84,
+            "birds_detected": 4,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 434,
+            "total_count": 84,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 435,
+            "total_count": 84,
+            "birds_detected": 6,
+            "active_tracks": 4
+        },
+        {
+            "frame_idx": 436,
+            "total_count": 85,
+            "birds_detected": 3,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 437,
+            "total_count": 86,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 438,
+            "total_count": 86,
+            "birds_detected": 4,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 439,
+            "total_count": 86,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 440,
+            "total_count": 87,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 441,
+            "total_count": 87,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 442,
+            "total_count": 88,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 443,
+            "total_count": 88,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 444,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 445,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 446,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 447,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 448,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 449,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 450,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 451,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 452,
+            "total_count": 89,
+            "birds_detected": 7,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 453,
+            "total_count": 89,
+            "birds_detected": 7,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 454,
+            "total_count": 89,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 455,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 456,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 457,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 458,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 459,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 460,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 461,
+            "total_count": 89,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 462,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 463,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 464,
+            "total_count": 89,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 465,
+            "total_count": 89,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 466,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 467,
+            "total_count": 89,
+            "birds_detected": 1,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 468,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 469,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 470,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 471,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 472,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 473,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 474,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 475,
+            "total_count": 89,
+            "birds_detected": 3,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 476,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 477,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 478,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 479,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 480,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 481,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 482,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 483,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 484,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 485,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 486,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 487,
+            "total_count": 89,
+            "birds_detected": 6,
+            "active_tracks": 3
+        },
+        {
+            "frame_idx": 488,
+            "total_count": 89,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 489,
+            "total_count": 89,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 490,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 491,
+            "total_count": 89,
+            "birds_detected": 5,
+            "active_tracks": 2
+        },
+        {
+            "frame_idx": 492,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 493,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 494,
+            "total_count": 89,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 495,
+            "total_count": 89,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 496,
+            "total_count": 89,
+            "birds_detected": 4,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 497,
+            "total_count": 89,
+            "birds_detected": 2,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 498,
+            "total_count": 89,
+            "birds_detected": 0,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 499,
+            "total_count": 90,
+            "birds_detected": 7,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 500,
+            "total_count": 90,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 501,
+            "total_count": 90,
+            "birds_detected": 7,
+            "active_tracks": 0
+        },
+        {
+            "frame_idx": 502,
+            "total_count": 90,
+            "birds_detected": 8,
+            "active_tracks": 1
+        },
+        {
+            "frame_idx": 503,
+            "total_count": 90,
+            "birds_detected": 8,
+            "active_tracks": 1
+        }
+    ],
+    "roi_polygon": [
+        [
+            300,
+            250
+        ],
+        [
+            400,
+            250
+        ],
+        [
+            400,
+            300
+        ],
+        [
+            300,
+            300
+        ]
+    ]
+}
