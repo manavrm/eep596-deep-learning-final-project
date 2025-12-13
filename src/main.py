@@ -21,11 +21,9 @@ def pipeline(video_path: str) -> Dict[str, Any]:
 
     root = Path(__file__).resolve().parent
     data_dir = root / "data"
-    data_dir.mkdir(parents=True, exist_ok=True)
-
     base_name = Path(video_path).stem
-    output_video_path = str(data_dir / f"{base_name}_OUTPUT.mp4")
-    output_json_path = str(data_dir / f"{base_name}_STATS.json")
+    output_video_path = str(root / f"results/{base_name}_OUTPUT.mp4")
+    output_json_path = str(root / f"results/{base_name}_STATS.json")
 
     roi_path = data_dir / "roi_polygon.npy"
     if roi_path.exists():
