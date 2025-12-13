@@ -22,8 +22,8 @@ def pipeline(video_path: str) -> Dict[str, Any]:
     root = Path(__file__).resolve().parent
     data_dir = root / "data"
     base_name = Path(video_path).stem
-    output_video_path = str(root / f"results/{base_name}_OUTPUT.mp4")
-    output_json_path = str(root / f"results/{base_name}_STATS.json")
+    output_video_path = str(f"results/{base_name}_OUTPUT.mp4")
+    output_json_path = str(f"results/{base_name}_STATS.json")
 
 
     roi_polygon = getattr(config, "ROI_POLYGON", None)
