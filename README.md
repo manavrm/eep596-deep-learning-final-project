@@ -77,6 +77,8 @@ The system combines state-of-the-art computer vision models (YOLOv11 for detecti
    - Click "Save"
    - Run the notebook.
 
+![Upload to Google Colab this way](colab.png)
+
 **Note**: The repository uses Git LFS for model weights. The pre-trained YOLO and SAM model (`checkpoints/yolo11x.pt` and `checkpoints/sam2_b.pt`) will be automatically downloaded during cloning.
 
 - The notebook will automatically:
