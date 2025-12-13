@@ -3,6 +3,15 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
+# Ignore everything inside data/
+data/*
+
+# But keep the data directory itself
+!data/
+
+# Allow this one specific file
+!data/downloaded_video.mp4
+
 # User-specific files
 *.rsuser
 *.suo

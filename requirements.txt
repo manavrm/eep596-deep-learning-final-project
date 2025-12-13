@@ -1,5 +1,9 @@
 yt-dlp
-ultralytics
+ultralytics>=8.3.0
 opencv-python
 tqdm
 numpy
+torch>=1.8.0
+torchvision>=0.9.0
+matplotlib
+Pillow
