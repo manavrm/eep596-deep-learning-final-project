@@ -45,7 +45,7 @@ YOLO_MAX_DET = 100
 YOLO_MIN_BIRD_CONFIDENCE = 0.05
 
 # SAM Segmentation Parameters
-SAM_MODEL_PATH = "sam2_b.pt" # Model will be downloaded through ultralytics
+SAM_MODEL_PATH = "checkpoints/sam2_b.pt" # Model will be downloaded through ultralytics
 
 # ============================================================================
 # TRACKING CONFIGURATION

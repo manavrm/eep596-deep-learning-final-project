@@ -36,8 +36,8 @@ def pipeline(video_path: str) -> Dict[str, Any]:
     validation_enabled = getattr(config, "VALIDATION_ENABLED", True)
     bird_tracker = BirdTracker(roi_polygon, validation_enabled=validation_enabled, config=None)
 
-    yolo_path = getattr(config, "YOLO_MODEL_PATH", "data/yolo11x.pt")
-    sam_path = getattr(config, "SAM_MODEL_PATH", "sam2_b.pt")
+    yolo_path = getattr(config, "YOLO_MODEL_PATH", "checkpoints/yolo11x.pt")
+    sam_path = getattr(config, "SAM_MODEL_PATH", "checkpoints/sam2_b.pt")
     detector = BirdDetector(yolo_model_path=yolo_path, sam_model_path=sam_path)
 
     # Video setup
