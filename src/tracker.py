@@ -414,7 +414,6 @@ class BirdTracker:
 
             if centroid: # and self.is_in_tracking_zone(centroid):
                 in_roi, roi_confidence = self.simple_roi_detection(mask)
-                print(centroid, in_roi, roi_confidence)
                 if in_roi:
                     birds_in_roi_this_frame += 1
 
