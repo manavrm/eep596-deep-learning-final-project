@@ -393,6 +393,8 @@ class BirdTracker:
     
     def update_tracks(self, bird_detections):
 
+        print(bird_detections)
+
         self.frame_count += 1
         self.update_recently_lost_tracks()
         

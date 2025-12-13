@@ -48,8 +48,7 @@ class BirdDetector:
                     cls_id = int(box.cls)
                     confidence = float(box.conf.item()) if hasattr(box.conf, 'item') else float(box.conf)
                     class_name = self.yolo_model.names[cls_id]
-                    print(class_name)
-                    if class_name == 'bird' and confidence >= min_confidence:
+                    if class_name in ['bird', 'airplane'] and confidence >= min_confidence:
                         bird_boxes.append(box.xyxy[0].cpu().numpy().tolist())
                         bird_confidences.append(confidence)
                 except Exception as e:
