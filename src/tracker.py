@@ -370,7 +370,7 @@ class BirdTracker:
         tracks_to_move = []
         for track_id, track_data in self.bird_tracks.items():
             frames_since_seen = self.frame_count - track_data['last_seen']
-            if frames_since_seen >= 1:
+            if frames_since_seen >= 2:
                 tracks_to_move.append(track_id)
 
         for track_id in tracks_to_move:
