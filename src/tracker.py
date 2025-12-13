@@ -371,7 +371,7 @@ class BirdTracker:
         tracks_to_move = []
         for track_id, track_data in self.bird_tracks.items():
             frames_since_seen = self.frame_count - track_data['last_seen']
-            if frames_since_seen >= 2:
+            if frames_since_seen >= 1:
                 tracks_to_move.append(track_id)
 
         for track_id in tracks_to_move:
@@ -395,7 +395,8 @@ class BirdTracker:
     def update_tracks(self, bird_detections):
 
         self.frame_count += 1
-        
+        self.update_recently_lost_tracks()
+
         # Process pending validations
         if self.validation_enabled:
             self.process_pending_validations()
@@ -567,8 +568,6 @@ class BirdTracker:
             print(f"Frame {self.frame_count}: {len(zone_detections)} detections, "
                   f"{birds_in_roi_this_frame} in ROI, {active_tracks} active, "
                   f"{lost_tracks} lost, {confirmed_birds} confirmed, {pending_birds} pending validation")
-            
-        self.update_recently_lost_tracks()
     
     def process_end_of_video(self):
 
